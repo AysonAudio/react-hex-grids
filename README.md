@@ -2,6 +2,7 @@
 
 React TSX function components.
 Drag-and-drop nodes onto hexagonal grids.
+An example usage in a React app can be found in /app-demo/
 
 ![](demo.gif)
 
